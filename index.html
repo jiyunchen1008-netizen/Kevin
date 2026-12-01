@@ -318,9 +318,10 @@ progress::-moz-progress-bar { border-radius: 99px; background: #8754eb; }
   align-items: center;
 }
 .inventory-head { justify-content: space-between; gap: 14px; margin-bottom: 13px; }
-.inventory-title { gap: 11px; }
+.inventory-title { flex-wrap: wrap; align-items: baseline; gap: 4px 11px; }
 .inventory-title h2 { margin: 0; font-size: 23px; line-height: 1.35; font-weight: 760; letter-spacing: .005em; }
-.inventory-title span { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.inventory-caption { font-size: 13px; color: var(--muted); }
+#gift-count { white-space: nowrap; }
 .toolbar { gap: 13px; }
 .action-group { gap: 8px; }
 .step-control { gap: 9px; }
@@ -721,7 +722,10 @@ SOFTWARE.
 
     <section class="inventory" aria-labelledby="gift-title">
       <div class="inventory-head">
-        <div class="inventory-title"><h2 id="gift-title">礼物计分</h2><span id="gift-count"></span></div>
+        <div class="inventory-title">
+          <h2 id="gift-title">礼物计分</h2>
+          <span class="inventory-caption"><span id="gift-count"></span>（部份礼物，其他礼物可手动添加）</span>
+        </div>
         <div class="toolbar">
           <div class="step-control"><span id="step-label">送多个</span><div class="steps" role="group" aria-labelledby="step-label" id="steps"></div></div>
           <div class="action-group">
